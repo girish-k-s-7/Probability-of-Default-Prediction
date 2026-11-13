@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreditRisk AI | Default Prediction</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">
+            <div class="logo">PD</div>
+            <div>
+                <h1>CreditRisk AI</h1>
+                <p>Probability of Default</p>
+            </div>
+        </div>
+
+        <span class="status">ML + Gemini</span>
+    </header>
+
+    <main>
+
+        <!-- Introduction -->
+        <section class="hero">
+            <p class="eyebrow">CREDIT RISK ANALYTICS</p>
+            <h2>Customer Risk Assessment</h2>
+
+            <p>
+                Enter customer credit information to estimate default
+                probability and receive an AI-generated explanation.
+            </p>
+        </section>
+
+        <!-- Project Information -->
+        <section class="info-grid">
+
+            <article class="card">
+                <span>ML MODEL</span>
+                <h3>Random Forest</h3>
+                <p>Predictive analysis</p>
+            </article>
+
+            <article class="card">
+                <span>AI EXPLANATION</span>
+                <h3>Gemini</h3>
+                <p>Simple-language summary</p>
+            </article>
+
+            <article class="card">
+                <span>INPUT FEATURES</span>
+                <h3>23</h3>
+                <p>Credit and payment details</p>
+            </article>
+
+        </section>
+
+        <!-- Customer Input Form -->
+        <section class="panel">
+
+            <h2>Customer Information</h2>
+
+            <p class="muted">
+                Complete the fields below. The feature names match
+                the dataset used to train the model.
+            </p>
+
+            <form id="prediction-form">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <div id="personal-fields" class="form-grid"></div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Repayment History</legend>
+
+                    <p class="hint">
+                        Enter the repayment status codes used by the dataset.
+                    </p>
+
+                    <div id="repayment-fields" class="form-grid"></div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Monthly Bill Amounts</legend>
+                    <div id="bill-fields" class="form-grid"></div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Previous Payment Amounts</legend>
+                    <div id="payment-fields" class="form-grid"></div>
+                </fieldset>
+
+                <div class="actions">
+
+                    <button type="reset" class="secondary">
+                        Clear Form
+                    </button>
+
+                    <button type="submit" id="predict-button">
+                        Predict Default Risk
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- Error Message -->
+        <p id="error-message" class="error" role="alert" hidden></p>
+
+        <!-- Prediction Results -->
+        <section id="result-section" class="panel" hidden>
+
+            <p class="eyebrow">ASSESSMENT RESULT</p>
+            <h2>Prediction Summary</h2>
+
+            <div class="result-grid">
+
+                <article class="result-box">
+                    <p>Default Probability</p>
+                    <h3 id="probability-result">--</h3>
+                </article>
+
+                <article class="result-box">
+                    <p>Classification</p>
+                    <h3 id="prediction-result">--</h3>
+                </article>
+
+                <article class="result-box">
+                    <p>Decision Threshold</p>
+                    <h3 id="threshold-result">--</h3>
+                </article>
+
+            </div>
+
+            <!-- AI Explanation -->
+            <div class="explanation">
+
+                <h3>AI Explanation</h3>
+
+                <div id="summary-result"></div>
+
+                <p class="muted">
+                    Explanation source:
+                    <strong id="explanation-source">--</strong>
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            Educational demonstration only. Predictions are estimates,
+            not guarantees of future customer behavior.
+        </footer>
+
+    </main>
+
+</body>
+</html>
